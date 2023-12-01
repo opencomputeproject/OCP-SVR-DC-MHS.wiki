@@ -1,4 +1,4 @@
-![DC-MHS](https://github.com/opencomputeproject/OCP-SVR-DC-MHS/assets/111308254/1c802555-8a65-425d-b9b5-0b4600f59106)
+<img src="https://github.com/opencomputeproject/OCP-SVR-DC-MHS/assets/111308254/1c802555-8a65-425d-b9b5-0b4600f59106" width="125" alt="Data Center – Modular Hardware System (DC-MHS) Sub-Project logo" />
 
 # Welcome to the OCP Data Center – Modular Hardware System (DC-MHS) Sub-Project WIKI!
 
