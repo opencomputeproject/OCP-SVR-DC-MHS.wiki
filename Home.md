@@ -1,3 +1,5 @@
+![DC-MHS](https://github.com/opencomputeproject/OCP-SVR-DC-MHS/assets/111308254/1c802555-8a65-425d-b9b5-0b4600f59106)
+
 # Welcome to the OCP Data Center – Modular Hardware System (DC-MHS) Sub-Project WIKI!
 
 DC-MHS R1 envisions interoperability between key elements of datacenter, edge and enterprise infrastructure by providing consistent interfaces and form factors among modular building blocks.
